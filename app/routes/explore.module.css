@@ -1,0 +1,255 @@
+.page {
+  min-height: 100vh;
+  background: var(--color-neutral-1);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+.header {
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font: var(--font-heading);
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+  font-size: var(--font-size-2);
+  color: var(--color-neutral-11);
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.searchBox {
+  flex: 1;
+  min-width: 250px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.cryptoList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-height: 800px;
+  overflow-y: auto;
+  padding-right: var(--space-2);
+}
+
+.cryptoItem {
+  padding: var(--space-4);
+  border: 1px solid var(--color-neutral-6);
+  border-radius: var(--radius-3);
+  background: var(--color-neutral-2);
+  cursor: pointer;
+  transition: all 0.2s var(--ease);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cryptoItem:hover {
+  background: var(--color-neutral-3);
+  border-color: var(--color-accent-7);
+  transform: translateX(4px);
+}
+
+.cryptoItem.selected {
+  background: var(--color-accent-3);
+  border-color: var(--color-accent-9);
+}
+
+.cryptoIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-round);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cryptoInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.cryptoName {
+  font-weight: 600;
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-1) 0;
+  font-size: var(--font-size-2);
+}
+
+.cryptoSymbol {
+  color: var(--color-neutral-10);
+  font-size: var(--font-size-0);
+  margin: 0;
+}
+
+.cryptoPrice {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.price {
+  font-weight: 600;
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-1) 0;
+  font-size: var(--font-size-2);
+}
+
+.change {
+  font-size: var(--font-size-0);
+  font-weight: 500;
+  margin: 0;
+}
+
+.change.positive {
+  color: var(--color-success-11);
+}
+
+.change.negative {
+  color: var(--color-error-11);
+}
+
+.chartSection {
+  position: sticky;
+  top: calc(var(--space-6) + 60px);
+}
+
+.chartCard {
+  min-height: 600px;
+}
+
+.chartHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.chartTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.chartIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-round);
+  object-fit: cover;
+}
+
+.chartInfo h3 {
+  font-size: var(--font-size-4);
+  font-weight: 700;
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.chartInfo p {
+  font-size: var(--font-size-1);
+  color: var(--color-neutral-10);
+  margin: 0;
+}
+
+.chartPrice {
+  text-align: right;
+}
+
+.currentPrice {
+  font-size: var(--font-size-5);
+  font-weight: 700;
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.priceChange {
+  font-size: var(--font-size-2);
+  font-weight: 600;
+  margin: 0;
+}
+
+.chartControls {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.chartArea {
+  width: 100%;
+  height: 400px;
+  margin-bottom: var(--space-5);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.stat {
+  padding: var(--space-4);
+  background: var(--color-neutral-2);
+  border-radius: var(--radius-2);
+}
+
+.statLabel {
+  font-size: var(--font-size-0);
+  color: var(--color-neutral-10);
+  margin: 0 0 var(--space-2) 0;
+  text-transform: uppercase;
+  letter-spacing: var(--font-letterspacing-1);
+}
+
+.statValue {
+  font-size: var(--font-size-3);
+  font-weight: 600;
+  color: var(--color-neutral-12);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chartSection {
+    position: static;
+  }
+
+  .cryptoList {
+    max-height: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: var(--space-4);
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .chartArea {
+    height: 300px;
+  }
+}

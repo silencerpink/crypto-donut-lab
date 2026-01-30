@@ -1,0 +1,119 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--color-accent-2) 0%, var(--color-interactive-2) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.card {
+  background: var(--color-neutral-1);
+  border: 1px solid var(--color-neutral-6);
+  box-shadow: var(--shadow-4);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.logo {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, var(--color-accent-9), var(--color-interactive-9));
+  border-radius: var(--radius-round);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent-contrast);
+  font-weight: 900;
+  font-size: var(--font-size-5);
+  margin: 0 auto var(--space-4);
+}
+
+.title {
+  font: var(--font-heading);
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+  font-size: var(--font-size-1);
+  color: var(--color-neutral-11);
+  margin: 0;
+}
+
+.tabs {
+  margin-bottom: var(--space-6);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.formActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-4) 0;
+}
+
+.dividerLine {
+  flex: 1;
+  height: 1px;
+  background: var(--color-neutral-6);
+}
+
+.dividerText {
+  font-size: var(--font-size-0);
+  color: var(--color-neutral-10);
+  text-transform: uppercase;
+  letter-spacing: var(--font-letterspacing-1);
+}
+
+.footer {
+  text-align: center;
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-neutral-6);
+  font-size: var(--font-size-0);
+  color: var(--color-neutral-10);
+}
+
+.footerLink {
+  color: var(--color-accent-11);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s var(--ease);
+}
+
+.footerLink:hover {
+  color: var(--color-accent-9);
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: var(--space-4);
+  }
+}
